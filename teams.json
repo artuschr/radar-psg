@@ -398,6 +398,15 @@
       "until": "2026-12-18",
       "estimated": true,
       "impact": 12
+    },
+    {
+      "team": "FC Barcelone",
+      "player": "Frenkie de Jong",
+      "injury": "Gêne musculaire contre le Deportivo (28/11), sorti vers l'heure de jeu, examens à venir ; absent probablement jusqu'à fin 2026 selon la presse (Yahoo Sports, 29/11)",
+      "since": "2026-11-28",
+      "until": "2027-01-03",
+      "estimated": true,
+      "impact": 12
     }
   ]
 }
