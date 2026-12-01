@@ -357,7 +357,7 @@
     {
       "team": "PSG",
       "player": "Désiré Doué",
-      "injury": "Rupture du ligament croisé antérieur du genou droit à Nice le 21/11, confirmée par le PSG (22/11), opération d'ici fin novembre ; 8 mois et demi à 9 mois d'absence en moyenne selon RMC, saison probablement terminée",
+      "injury": "Rupture du ligament croisé antérieur du genou droit à Nice le 21/11, confirmée par le PSG (22/11), opéré avec succès fin novembre ; 8 mois et demi à 9 mois d'absence en moyenne selon RMC, saison probablement terminée",
       "since": "2026-11-21",
       "until": "2027-08-01",
       "estimated": true,
@@ -375,7 +375,7 @@
     {
       "team": "PSG",
       "player": "Nuno Mendes",
-      "injury": "Lésion musculaire à la cuisse gauche, forfait contre Lorient (point médical PSG du 27/11), durée non communiquée",
+      "injury": "Lésion musculaire à la cuisse gauche, forfait contre Lorient (point médical PSG du 27/11), durée non communiquée ; poursuit ses soins et vise un retour à Toulouse selon la presse (30/11)",
       "since": "2026-11-27",
       "until": "2026-12-12",
       "estimated": true,
@@ -402,11 +402,20 @@
     {
       "team": "FC Barcelone",
       "player": "Frenkie de Jong",
-      "injury": "Gêne musculaire contre le Deportivo (28/11), sorti vers l'heure de jeu, examens à venir ; absent probablement jusqu'à fin 2026 selon la presse (Yahoo Sports, 29/11)",
+      "injury": "Lésion au soléaire (mollet) contre le Deportivo (28/11), confirmée par les examens du 30/11 ; environ un mois d'absence selon la presse catalane, retour visé début janvier (Sport, 30/11)",
       "since": "2026-11-28",
       "until": "2027-01-03",
       "estimated": true,
       "impact": 12
+    },
+    {
+      "team": "Bayern Munich",
+      "player": "Konrad Laimer",
+      "injury": "Luxation des tendons de la cheville droite contre Hambourg (28/11), opéré le 29/11 ; jusqu'à trois mois d'absence selon Bild",
+      "since": "2026-11-28",
+      "until": "2027-02-28",
+      "estimated": true,
+      "impact": 10
     }
   ]
 }
