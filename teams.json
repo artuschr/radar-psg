@@ -384,9 +384,9 @@
     {
       "team": "Bayern Munich",
       "player": "Jamal Musiala",
-      "injury": "Nouvelle déchirure à la cuisse, absent 4 à 6 semaines selon la presse après confirmation du Bayern (27/11)",
+      "injury": "Nouvelle déchirure à la cuisse confirmée par le Bayern (27/11) ; absence désormais évaluée à environ huit semaines selon la presse (01/12), retour visé fin janvier",
       "since": "2026-11-27",
-      "until": "2027-01-08",
+      "until": "2027-01-22",
       "estimated": true,
       "impact": 25
     },
@@ -402,9 +402,9 @@
     {
       "team": "FC Barcelone",
       "player": "Frenkie de Jong",
-      "injury": "Lésion au soléaire (mollet) contre le Deportivo (28/11), confirmée par les examens du 30/11 ; environ un mois d'absence selon la presse catalane, retour visé début janvier (Sport, 30/11)",
+      "injury": "Lésion au soléaire (mollet) contre le Deportivo (28/11), confirmée par les examens du 30/11, le Barça ne donne pas de délai ; au moins six semaines selon Mundo Deportivo, pas de retour avant 2027 (01/12)",
       "since": "2026-11-28",
-      "until": "2027-01-03",
+      "until": "2027-01-09",
       "estimated": true,
       "impact": 12
     },
