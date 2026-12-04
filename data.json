@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T08:00:00+01:00",
+  "updated": "2026-12-04T08:00:00+01:00",
   "feed_url": "",
   "matches": [
     {
@@ -15,9 +15,9 @@
         "status": "announce",
         "members_open": null,
         "public_open": null,
-        "note": "Vente pas encore ouverte, aucune date annoncée par le club ni relayée par la presse au 03/12.",
+        "note": "Vente pas encore ouverte, aucune date annoncée par le club ni relayée par la presse au 04/12.",
         "availability": "unknown",
-        "checked": "2026-12-03T08:00:00+01:00",
+        "checked": "2026-12-04T08:00:00+01:00",
         "source": "https://billetterie.psg.fr/en/catalogue/match-foot-masculin-paris-vs-galatasaray"
       },
       "check_date": "2026-12-28T18:00:00+01:00",
@@ -37,7 +37,7 @@
         "public_open": null,
         "note": "Dépend du classement et du tirage.",
         "availability": "unknown",
-        "checked": "2026-12-03T08:00:00+01:00",
+        "checked": "2026-12-04T08:00:00+01:00",
         "source": null
       },
       "buy_url": "https://billetterie.psg.fr/"
@@ -56,7 +56,7 @@
         "public_open": null,
         "note": "Dépend du tirage.",
         "availability": "unknown",
-        "checked": "2026-12-03T08:00:00+01:00",
+        "checked": "2026-12-04T08:00:00+01:00",
         "source": null
       },
       "buy_url": "https://billetterie.psg.fr/"
@@ -75,7 +75,7 @@
         "public_open": null,
         "note": "Dépend du tirage.",
         "availability": "unknown",
-        "checked": "2026-12-03T08:00:00+01:00",
+        "checked": "2026-12-04T08:00:00+01:00",
         "source": null
       },
       "buy_url": "https://billetterie.psg.fr/"
@@ -94,94 +94,99 @@
         "public_open": null,
         "note": "Dépend du tirage.",
         "availability": "unknown",
-        "checked": "2026-12-03T08:00:00+01:00",
+        "checked": "2026-12-04T08:00:00+01:00",
         "source": null
       },
       "buy_url": "https://billetterie.psg.fr/"
     }
   ],
   "forecast": {
-    "updated": "2026-12-03T06:52+00:00",
+    "updated": "2026-12-04T06:52+00:00",
     "standings_date": "2026-11-27",
     "sims": 20000,
     "psg": {
-      "top8": 0.9476,
-      "barrages": 0.0524,
+      "top8": 0.9459,
+      "barrages": 0.0541,
       "out": 0.0,
-      "final": 0.231,
+      "final": 0.2329,
       "rounds": {
         "playoff": {
-          "p": 0.0524,
+          "p": 0.0541,
           "opponents": [
             {
-              "name": "FC Porto",
-              "p": 0.0801,
+              "name": "Villarreal",
+              "p": 0.087,
               "big": false
             },
             {
               "name": "RB Leipzig",
-              "p": 0.0791,
+              "p": 0.0768,
               "big": false
             },
             {
-              "name": "Villarreal",
-              "p": 0.0753,
-              "big": false
-            },
-            {
-              "name": "AS Roma",
-              "p": 0.0677,
-              "big": false
-            },
-            {
-              "name": "LASK Linz",
-              "p": 0.0667,
+              "name": "FC Porto",
+              "p": 0.074,
               "big": false
             },
             {
               "name": "Bodø/Glimt",
-              "p": 0.0639,
+              "p": 0.0675,
               "big": false
             },
             {
-              "name": "Naples",
-              "p": 0.0582,
-              "big": true
+              "name": "AS Roma",
+              "p": 0.0675,
+              "big": false
             },
             {
               "name": "Stuttgart",
-              "p": 0.0572,
+              "p": 0.062,
               "big": false
             },
             {
-              "name": "Fenerbahçe",
-              "p": 0.0515,
+              "name": "LASK Linz",
+              "p": 0.062,
               "big": false
             },
             {
               "name": "Manchester United",
-              "p": 0.0496,
+              "p": 0.0555,
               "big": true
             },
             {
-              "name": "Lille",
-              "p": 0.0448,
-              "big": false
+              "name": "Naples",
+              "p": 0.0509,
+              "big": true
             },
             {
-              "name": "Shakhtar Donetsk",
-              "p": 0.0439,
+              "name": "Fenerbahçe",
+              "p": 0.0481,
               "big": false
             },
             {
               "name": "PSV Eindhoven",
-              "p": 0.0439,
+              "p": 0.0444,
+              "big": false
+            },
+            {
+              "name": "Lille",
+              "p": 0.0389,
+              "big": false
+            },
+            {
+              "name": "Shakhtar Donetsk",
+              "p": 0.0361,
               "big": false
             },
             {
               "name": "Club Bruges",
-              "p": 0.0391,
+              "p": 0.0352,
               "big": false
+            },
+            {
+              "name": "Atlético de Madrid",
+              "p": 0.0333,
+              "big": true
             },
             {
               "name": "Galatasaray",
@@ -189,388 +194,383 @@
               "big": false
             },
             {
-              "name": "Atlético de Madrid",
-              "p": 0.0229,
+              "name": "RC Lens",
+              "p": 0.0222,
+              "big": false
+            },
+            {
+              "name": "Bayern Munich",
+              "p": 0.0194,
               "big": true
             },
             {
               "name": "Feyenoord",
-              "p": 0.0229,
+              "p": 0.0194,
               "big": false
             },
             {
               "name": "AEK Athènes",
-              "p": 0.02,
-              "big": false
-            },
-            {
-              "name": "RC Lens",
-              "p": 0.0172,
+              "p": 0.0185,
               "big": false
             },
             {
               "name": "Viking",
-              "p": 0.0172,
+              "p": 0.0167,
               "big": false
             },
             {
-              "name": "Bayern Munich",
-              "p": 0.0133,
-              "big": true
-            },
-            {
               "name": "Aston Villa",
-              "p": 0.0124,
+              "p": 0.012,
               "big": false
             }
           ],
-          "p_big": 0.1582,
+          "p_big": 0.1721,
           "known": null
         },
         "r16": {
-          "p": 0.9873,
+          "p": 0.9865,
           "opponents": [
             {
-              "name": "Atlético de Madrid",
-              "p": 0.0728,
-              "big": true
-            },
-            {
               "name": "Bayern Munich",
-              "p": 0.0667,
+              "p": 0.0713,
               "big": true
             },
             {
-              "name": "Stuttgart",
-              "p": 0.0601,
-              "big": false
+              "name": "Atlético de Madrid",
+              "p": 0.0705,
+              "big": true
             },
             {
               "name": "Manchester United",
-              "p": 0.0594,
+              "p": 0.06,
               "big": true
             },
             {
               "name": "Aston Villa",
-              "p": 0.0584,
+              "p": 0.0575,
+              "big": false
+            },
+            {
+              "name": "Stuttgart",
+              "p": 0.0571,
               "big": false
             },
             {
               "name": "Inter Milan",
-              "p": 0.0541,
+              "p": 0.0567,
               "big": true
             },
             {
               "name": "Galatasaray",
-              "p": 0.0531,
+              "p": 0.0535,
               "big": false
             },
             {
               "name": "Club Bruges",
-              "p": 0.0529,
-              "big": false
-            },
-            {
-              "name": "Borussia Dortmund",
-              "p": 0.0486,
-              "big": true
-            },
-            {
-              "name": "Fenerbahçe",
-              "p": 0.0482,
+              "p": 0.0524,
               "big": false
             },
             {
               "name": "Sporting",
-              "p": 0.0479,
+              "p": 0.0489,
               "big": false
             },
             {
-              "name": "FC Porto",
-              "p": 0.0434,
-              "big": false
-            },
-            {
-              "name": "RB Leipzig",
-              "p": 0.0366,
-              "big": false
-            },
-            {
-              "name": "Villarreal",
-              "p": 0.0366,
-              "big": false
-            },
-            {
-              "name": "Manchester City",
-              "p": 0.0359,
+              "name": "Borussia Dortmund",
+              "p": 0.0483,
               "big": true
             },
             {
-              "name": "AS Roma",
-              "p": 0.031,
-              "big": false
-            },
-            {
-              "name": "Bodø/Glimt",
-              "p": 0.0285,
-              "big": false
-            },
-            {
-              "name": "Naples",
-              "p": 0.0241,
-              "big": true
-            },
-            {
-              "name": "Betis Séville",
-              "p": 0.0233,
-              "big": false
-            },
-            {
-              "name": "Arsenal",
-              "p": 0.0199,
-              "big": true
-            },
-            {
-              "name": "PSV Eindhoven",
-              "p": 0.0173,
-              "big": false
-            },
-            {
-              "name": "Côme",
-              "p": 0.0156,
-              "big": false
-            },
-            {
-              "name": "Lille",
-              "p": 0.0152,
-              "big": false
-            },
-            {
-              "name": "LASK Linz",
-              "p": 0.0113,
-              "big": false
-            },
-            {
-              "name": "Liverpool",
-              "p": 0.0102,
-              "big": true
-            }
-          ],
-          "p_big": 0.4001,
-          "known": null
-        },
-        "qf": {
-          "p": 0.6843,
-          "opponents": [
-            {
-              "name": "Arsenal",
-              "p": 0.1044,
-              "big": true
-            },
-            {
-              "name": "Manchester City",
-              "p": 0.0887,
-              "big": true
-            },
-            {
-              "name": "Liverpool",
-              "p": 0.0867,
-              "big": true
-            },
-            {
-              "name": "FC Barcelone",
-              "p": 0.0812,
-              "big": true
-            },
-            {
-              "name": "Inter Milan",
-              "p": 0.0721,
-              "big": true
-            },
-            {
-              "name": "Bayern Munich",
-              "p": 0.0585,
-              "big": true
-            },
-            {
-              "name": "Côme",
-              "p": 0.0509,
-              "big": false
-            },
-            {
-              "name": "Betis Séville",
-              "p": 0.0479,
-              "big": false
-            },
-            {
-              "name": "Aston Villa",
+              "name": "Fenerbahçe",
               "p": 0.0456,
               "big": false
             },
             {
-              "name": "Real Madrid",
-              "p": 0.0454,
-              "big": true
-            },
-            {
-              "name": "Borussia Dortmund",
-              "p": 0.0443,
-              "big": true
-            },
-            {
-              "name": "Sporting",
-              "p": 0.0436,
-              "big": false
-            },
-            {
-              "name": "Atlético de Madrid",
-              "p": 0.0395,
-              "big": true
-            },
-            {
-              "name": "Manchester United",
-              "p": 0.0212,
-              "big": true
-            },
-            {
-              "name": "Stuttgart",
-              "p": 0.0207,
-              "big": false
-            },
-            {
-              "name": "Galatasaray",
-              "p": 0.0193,
-              "big": false
-            },
-            {
-              "name": "Club Bruges",
-              "p": 0.0191,
-              "big": false
-            },
-            {
               "name": "FC Porto",
-              "p": 0.0155,
+              "p": 0.0432,
               "big": false
             },
             {
               "name": "Villarreal",
-              "p": 0.0141,
-              "big": false
-            },
-            {
-              "name": "Naples",
-              "p": 0.0138,
-              "big": true
-            },
-            {
-              "name": "Fenerbahçe",
-              "p": 0.0137,
+              "p": 0.0371,
               "big": false
             },
             {
               "name": "RB Leipzig",
-              "p": 0.0134,
+              "p": 0.0366,
               "big": false
-            },
-            {
-              "name": "AS Roma",
-              "p": 0.011,
-              "big": false
-            }
-          ],
-          "p_big": 0.6559,
-          "known": null
-        },
-        "sf": {
-          "p": 0.4156,
-          "opponents": [
-            {
-              "name": "Liverpool",
-              "p": 0.1307,
-              "big": true
-            },
-            {
-              "name": "FC Barcelone",
-              "p": 0.1287,
-              "big": true
-            },
-            {
-              "name": "Arsenal",
-              "p": 0.1197,
-              "big": true
-            },
-            {
-              "name": "Real Madrid",
-              "p": 0.1163,
-              "big": true
             },
             {
               "name": "Manchester City",
-              "p": 0.0855,
+              "p": 0.0364,
               "big": true
             },
             {
-              "name": "Inter Milan",
-              "p": 0.0668,
-              "big": true
-            },
-            {
-              "name": "Bayern Munich",
-              "p": 0.0615,
-              "big": true
-            },
-            {
-              "name": "Atlético de Madrid",
-              "p": 0.0339,
-              "big": true
-            },
-            {
-              "name": "Borussia Dortmund",
-              "p": 0.0312,
-              "big": true
-            },
-            {
-              "name": "Sporting",
-              "p": 0.0303,
+              "name": "AS Roma",
+              "p": 0.0313,
               "big": false
             },
             {
-              "name": "Aston Villa",
-              "p": 0.0291,
-              "big": false
-            },
-            {
-              "name": "Côme",
-              "p": 0.0278,
+              "name": "Bodø/Glimt",
+              "p": 0.0295,
               "big": false
             },
             {
               "name": "Betis Séville",
-              "p": 0.0259,
-              "big": false
-            },
-            {
-              "name": "Manchester United",
-              "p": 0.0154,
-              "big": true
-            },
-            {
-              "name": "Stuttgart",
-              "p": 0.0118,
-              "big": false
-            },
-            {
-              "name": "Galatasaray",
-              "p": 0.0117,
+              "p": 0.0239,
               "big": false
             },
             {
               "name": "Naples",
-              "p": 0.0101,
+              "p": 0.023,
+              "big": true
+            },
+            {
+              "name": "Arsenal",
+              "p": 0.0196,
+              "big": true
+            },
+            {
+              "name": "PSV Eindhoven",
+              "p": 0.0172,
+              "big": false
+            },
+            {
+              "name": "Côme",
+              "p": 0.0149,
+              "big": false
+            },
+            {
+              "name": "Lille",
+              "p": 0.0149,
+              "big": false
+            },
+            {
+              "name": "LASK Linz",
+              "p": 0.0107,
+              "big": false
+            }
+          ],
+          "p_big": 0.4055,
+          "known": null
+        },
+        "qf": {
+          "p": 0.6818,
+          "opponents": [
+            {
+              "name": "Arsenal",
+              "p": 0.1042,
+              "big": true
+            },
+            {
+              "name": "Manchester City",
+              "p": 0.0961,
+              "big": true
+            },
+            {
+              "name": "Liverpool",
+              "p": 0.0856,
+              "big": true
+            },
+            {
+              "name": "FC Barcelone",
+              "p": 0.0818,
+              "big": true
+            },
+            {
+              "name": "Inter Milan",
+              "p": 0.0715,
+              "big": true
+            },
+            {
+              "name": "Bayern Munich",
+              "p": 0.0598,
+              "big": true
+            },
+            {
+              "name": "Côme",
+              "p": 0.0518,
+              "big": false
+            },
+            {
+              "name": "Aston Villa",
+              "p": 0.0486,
+              "big": false
+            },
+            {
+              "name": "Betis Séville",
+              "p": 0.0465,
+              "big": false
+            },
+            {
+              "name": "Borussia Dortmund",
+              "p": 0.0445,
+              "big": true
+            },
+            {
+              "name": "Real Madrid",
+              "p": 0.0439,
+              "big": true
+            },
+            {
+              "name": "Sporting",
+              "p": 0.0439,
+              "big": false
+            },
+            {
+              "name": "Atlético de Madrid",
+              "p": 0.037,
+              "big": true
+            },
+            {
+              "name": "Manchester United",
+              "p": 0.0205,
+              "big": true
+            },
+            {
+              "name": "Club Bruges",
+              "p": 0.02,
+              "big": false
+            },
+            {
+              "name": "Galatasaray",
+              "p": 0.0199,
+              "big": false
+            },
+            {
+              "name": "Stuttgart",
+              "p": 0.0187,
+              "big": false
+            },
+            {
+              "name": "FC Porto",
+              "p": 0.015,
+              "big": false
+            },
+            {
+              "name": "Villarreal",
+              "p": 0.0142,
+              "big": false
+            },
+            {
+              "name": "Fenerbahçe",
+              "p": 0.014,
+              "big": false
+            },
+            {
+              "name": "Naples",
+              "p": 0.013,
+              "big": true
+            },
+            {
+              "name": "RB Leipzig",
+              "p": 0.0128,
+              "big": false
+            },
+            {
+              "name": "AS Roma",
+              "p": 0.0107,
+              "big": false
+            }
+          ],
+          "p_big": 0.6578,
+          "known": null
+        },
+        "sf": {
+          "p": 0.4118,
+          "opponents": [
+            {
+              "name": "FC Barcelone",
+              "p": 0.1282,
+              "big": true
+            },
+            {
+              "name": "Liverpool",
+              "p": 0.1263,
+              "big": true
+            },
+            {
+              "name": "Arsenal",
+              "p": 0.122,
+              "big": true
+            },
+            {
+              "name": "Real Madrid",
+              "p": 0.1182,
+              "big": true
+            },
+            {
+              "name": "Manchester City",
+              "p": 0.0832,
+              "big": true
+            },
+            {
+              "name": "Inter Milan",
+              "p": 0.0679,
+              "big": true
+            },
+            {
+              "name": "Bayern Munich",
+              "p": 0.0605,
+              "big": true
+            },
+            {
+              "name": "Atlético de Madrid",
+              "p": 0.0329,
+              "big": true
+            },
+            {
+              "name": "Borussia Dortmund",
+              "p": 0.0327,
+              "big": true
+            },
+            {
+              "name": "Aston Villa",
+              "p": 0.0294,
+              "big": false
+            },
+            {
+              "name": "Sporting",
+              "p": 0.0285,
+              "big": false
+            },
+            {
+              "name": "Betis Séville",
+              "p": 0.0273,
+              "big": false
+            },
+            {
+              "name": "Côme",
+              "p": 0.0268,
+              "big": false
+            },
+            {
+              "name": "Manchester United",
+              "p": 0.0168,
+              "big": true
+            },
+            {
+              "name": "Stuttgart",
+              "p": 0.0129,
+              "big": false
+            },
+            {
+              "name": "Galatasaray",
+              "p": 0.0112,
+              "big": false
+            },
+            {
+              "name": "FC Porto",
+              "p": 0.0103,
+              "big": false
+            },
+            {
+              "name": "Naples",
+              "p": 0.0102,
               "big": true
             }
           ],
-          "p_big": 0.7998,
+          "p_big": 0.7987,
           "known": null
         }
       }
@@ -588,9 +588,9 @@
       {
         "team": "Arsenal",
         "player": "Bukayo Saka",
-        "injury": "Blessure au quadriceps contre le Bayern (21/10), pas d'opération, « environ huit semaines » d'indisponibilité dont quatre déjà passées (Arteta, 20/11)",
+        "injury": "Blessure au quadriceps contre le Bayern (21/10), pas d'opération ; retour repoussé : « encore à quelques semaines de reprendre l'entraînement collectif » (Arteta, 01/12)",
         "since": "2026-10-21",
-        "until": "2026-12-16",
+        "until": "2027-01-05",
         "estimated": true,
         "impact": 20
       },
@@ -647,6 +647,15 @@
         "until": "2027-02-28",
         "estimated": true,
         "impact": 10
+      },
+      {
+        "team": "FC Barcelone",
+        "player": "Lamine Yamal",
+        "injury": "Lésion légère aux ischio-jambiers droits contre l'Atlético (02/12), confirmée par le Barça ; absent jusqu'en janvier, retour visé le 03/01 contre l'Espanyol selon la presse",
+        "since": "2026-12-02",
+        "until": "2027-01-03",
+        "estimated": true,
+        "impact": 35
       }
     ],
     "table": [
@@ -655,7 +664,7 @@
         "played": 5,
         "pts": 15,
         "gd": 10,
-        "p_top8": 0.992,
+        "p_top8": 0.993,
         "p_ko": 1.0,
         "big": true
       },
@@ -664,7 +673,7 @@
         "played": 5,
         "pts": 13,
         "gd": 15,
-        "p_top8": 0.948,
+        "p_top8": 0.946,
         "p_ko": 1.0,
         "big": true
       },
@@ -673,7 +682,7 @@
         "played": 5,
         "pts": 12,
         "gd": 14,
-        "p_top8": 0.688,
+        "p_top8": 0.69,
         "p_ko": 1.0,
         "big": false
       },
@@ -682,7 +691,7 @@
         "played": 5,
         "pts": 12,
         "gd": 11,
-        "p_top8": 0.889,
+        "p_top8": 0.88,
         "p_ko": 1.0,
         "big": true
       },
@@ -691,7 +700,7 @@
         "played": 5,
         "pts": 12,
         "gd": 7,
-        "p_top8": 0.868,
+        "p_top8": 0.866,
         "p_ko": 1.0,
         "big": true
       },
@@ -700,7 +709,7 @@
         "played": 5,
         "pts": 12,
         "gd": 4,
-        "p_top8": 0.551,
+        "p_top8": 0.556,
         "p_ko": 1.0,
         "big": false
       },
@@ -709,7 +718,7 @@
         "played": 5,
         "pts": 11,
         "gd": 5,
-        "p_top8": 0.744,
+        "p_top8": 0.746,
         "p_ko": 1.0,
         "big": true
       },
@@ -718,7 +727,7 @@
         "played": 5,
         "pts": 10,
         "gd": 5,
-        "p_top8": 0.548,
+        "p_top8": 0.55,
         "p_ko": 1.0,
         "big": true
       },
@@ -727,7 +736,7 @@
         "played": 5,
         "pts": 10,
         "gd": 4,
-        "p_top8": 0.306,
+        "p_top8": 0.303,
         "p_ko": 1.0,
         "big": false
       },
@@ -736,7 +745,7 @@
         "played": 5,
         "pts": 10,
         "gd": 2,
-        "p_top8": 0.288,
+        "p_top8": 0.289,
         "p_ko": 0.999,
         "big": true
       },
@@ -745,7 +754,7 @@
         "played": 5,
         "pts": 9,
         "gd": 5,
-        "p_top8": 0.231,
+        "p_top8": 0.234,
         "p_ko": 0.996,
         "big": false
       },
@@ -754,7 +763,7 @@
         "played": 5,
         "pts": 9,
         "gd": 4,
-        "p_top8": 0.348,
+        "p_top8": 0.345,
         "p_ko": 0.997,
         "big": true
       },
@@ -763,8 +772,8 @@
         "played": 5,
         "pts": 9,
         "gd": 1,
-        "p_top8": 0.107,
-        "p_ko": 0.979,
+        "p_top8": 0.109,
+        "p_ko": 0.98,
         "big": false
       },
       {
@@ -772,7 +781,7 @@
         "played": 5,
         "pts": 9,
         "gd": 0,
-        "p_top8": 0.1,
+        "p_top8": 0.102,
         "p_ko": 0.978,
         "big": false
       },
@@ -781,8 +790,8 @@
         "played": 5,
         "pts": 8,
         "gd": 6,
-        "p_top8": 0.192,
-        "p_ko": 0.983,
+        "p_top8": 0.19,
+        "p_ko": 0.984,
         "big": true
       },
       {
@@ -799,8 +808,8 @@
         "played": 5,
         "pts": 7,
         "gd": 1,
-        "p_top8": 0.031,
-        "p_ko": 0.868,
+        "p_top8": 0.032,
+        "p_ko": 0.869,
         "big": false
       },
       {
@@ -808,8 +817,8 @@
         "played": 5,
         "pts": 7,
         "gd": 1,
-        "p_top8": 0.064,
-        "p_ko": 0.917,
+        "p_top8": 0.062,
+        "p_ko": 0.916,
         "big": true
       },
       {
@@ -817,7 +826,7 @@
         "played": 5,
         "pts": 7,
         "gd": 0,
-        "p_top8": 0.032,
+        "p_top8": 0.03,
         "p_ko": 0.865,
         "big": true
       },
@@ -826,8 +835,8 @@
         "played": 5,
         "pts": 7,
         "gd": -4,
-        "p_top8": 0.011,
-        "p_ko": 0.693,
+        "p_top8": 0.012,
+        "p_ko": 0.696,
         "big": false
       },
       {
@@ -835,8 +844,8 @@
         "played": 5,
         "pts": 6,
         "gd": 0,
-        "p_top8": 0.003,
-        "p_ko": 0.462,
+        "p_top8": 0.002,
+        "p_ko": 0.456,
         "big": false
       },
       {
@@ -845,7 +854,7 @@
         "pts": 6,
         "gd": 0,
         "p_top8": 0.01,
-        "p_ko": 0.729,
+        "p_ko": 0.73,
         "big": false
       },
       {
@@ -854,7 +863,7 @@
         "pts": 6,
         "gd": -4,
         "p_top8": 0.006,
-        "p_ko": 0.653,
+        "p_ko": 0.658,
         "big": false
       },
       {
@@ -863,7 +872,7 @@
         "pts": 6,
         "gd": -5,
         "p_top8": 0.005,
-        "p_ko": 0.647,
+        "p_ko": 0.646,
         "big": false
       },
       {
@@ -872,7 +881,7 @@
         "pts": 5,
         "gd": 2,
         "p_top8": 0.003,
-        "p_ko": 0.582,
+        "p_ko": 0.578,
         "big": false
       },
       {
@@ -881,7 +890,7 @@
         "pts": 4,
         "gd": -1,
         "p_top8": 0.0,
-        "p_ko": 0.252,
+        "p_ko": 0.251,
         "big": false
       },
       {
@@ -890,7 +899,7 @@
         "pts": 4,
         "gd": -3,
         "p_top8": 0.0,
-        "p_ko": 0.109,
+        "p_ko": 0.105,
         "big": false
       },
       {
@@ -899,7 +908,7 @@
         "pts": 4,
         "gd": -5,
         "p_top8": 0.0,
-        "p_ko": 0.32,
+        "p_ko": 0.322,
         "big": false
       },
       {
@@ -908,7 +917,7 @@
         "pts": 4,
         "gd": -5,
         "p_top8": 0.0,
-        "p_ko": 0.404,
+        "p_ko": 0.407,
         "big": true
       },
       {
@@ -926,7 +935,7 @@
         "pts": 3,
         "gd": -7,
         "p_top8": 0.0,
-        "p_ko": 0.094,
+        "p_ko": 0.092,
         "big": false
       },
       {

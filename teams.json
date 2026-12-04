@@ -348,9 +348,9 @@
     {
       "team": "Arsenal",
       "player": "Bukayo Saka",
-      "injury": "Blessure au quadriceps contre le Bayern (21/10), pas d'opération, « environ huit semaines » d'indisponibilité dont quatre déjà passées (Arteta, 20/11)",
+      "injury": "Blessure au quadriceps contre le Bayern (21/10), pas d'opération ; retour repoussé : « encore à quelques semaines de reprendre l'entraînement collectif » (Arteta, 01/12)",
       "since": "2026-10-21",
-      "until": "2026-12-16",
+      "until": "2027-01-05",
       "estimated": true,
       "impact": 20
     },
@@ -407,6 +407,15 @@
       "until": "2027-02-28",
       "estimated": true,
       "impact": 10
+    },
+    {
+      "team": "FC Barcelone",
+      "player": "Lamine Yamal",
+      "injury": "Lésion légère aux ischio-jambiers droits contre l'Atlético (02/12), confirmée par le Barça ; absent jusqu'en janvier, retour visé le 03/01 contre l'Espanyol selon la presse",
+      "since": "2026-12-02",
+      "until": "2027-01-03",
+      "estimated": true,
+      "impact": 35
     }
   ]
 }
