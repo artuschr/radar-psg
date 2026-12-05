@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:00:00+01:00",
+  "updated": "2026-12-05T08:00:00+01:00",
   "feed_url": "",
   "matches": [
     {
@@ -15,9 +15,9 @@
         "status": "announce",
         "members_open": null,
         "public_open": null,
-        "note": "Vente pas encore ouverte, aucune date annoncée par le club ni relayée par la presse au 04/12.",
+        "note": "Vente pas encore ouverte, aucune date annoncée par le club ni relayée par la presse au 05/12.",
         "availability": "unknown",
-        "checked": "2026-12-04T08:00:00+01:00",
+        "checked": "2026-12-05T08:00:00+01:00",
         "source": "https://billetterie.psg.fr/en/catalogue/match-foot-masculin-paris-vs-galatasaray"
       },
       "check_date": "2026-12-28T18:00:00+01:00",
@@ -37,7 +37,7 @@
         "public_open": null,
         "note": "Dépend du classement et du tirage.",
         "availability": "unknown",
-        "checked": "2026-12-04T08:00:00+01:00",
+        "checked": "2026-12-05T08:00:00+01:00",
         "source": null
       },
       "buy_url": "https://billetterie.psg.fr/"
@@ -56,7 +56,7 @@
         "public_open": null,
         "note": "Dépend du tirage.",
         "availability": "unknown",
-        "checked": "2026-12-04T08:00:00+01:00",
+        "checked": "2026-12-05T08:00:00+01:00",
         "source": null
       },
       "buy_url": "https://billetterie.psg.fr/"
@@ -75,7 +75,7 @@
         "public_open": null,
         "note": "Dépend du tirage.",
         "availability": "unknown",
-        "checked": "2026-12-04T08:00:00+01:00",
+        "checked": "2026-12-05T08:00:00+01:00",
         "source": null
       },
       "buy_url": "https://billetterie.psg.fr/"
@@ -94,14 +94,14 @@
         "public_open": null,
         "note": "Dépend du tirage.",
         "availability": "unknown",
-        "checked": "2026-12-04T08:00:00+01:00",
+        "checked": "2026-12-05T08:00:00+01:00",
         "source": null
       },
       "buy_url": "https://billetterie.psg.fr/"
     }
   ],
   "forecast": {
-    "updated": "2026-12-04T06:52+00:00",
+    "updated": "2026-12-05T06:51+00:00",
     "standings_date": "2026-11-27",
     "sims": 20000,
     "psg": {
